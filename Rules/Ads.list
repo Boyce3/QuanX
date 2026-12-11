@@ -1,0 +1,116 @@
+# 2025-12-14
+
+# ======= B ======= #
+
+# ==== 广告联盟 ====
+# Other
+host, adx-data.yfanads.com, reject
+host, baishan.cdn.adintl.cn, reject
+
+# Tencent
+host, adsmind.gdtimg.com, reject
+host, adsmind.ugdtimg.com, reject
+host, c2.gdt.qq.com, reject
+host, huatuocode.huatuo.qq.com, reject
+host, info4.video.qq.com, reject
+host, info6.video.qq.com, reject
+host, ios.bugly.qq.com, reject
+host, pro.bugly.qq.com, reject
+host, ios.video.mpush.qq.com, reject
+host, us.l.qq.com, reject
+host, mi.gdt.qq.com, reject
+host, otheve.beacon.qq.com, reject
+host, pgdt.gtimg.cn, reject
+host, pgdt.ugdtimg.com, reject
+host, qzs.gdtimg.com, reject
+host, qzs.qq.com, reject
+host, rmonitor.qq.com, reject
+host, sdk.e.qq.com, reject
+host, sdkconfig.video.qq.com, reject
+host, t.gdt.qq.com, reject
+host, tmead.y.qq.com, reject
+host, tmeadbak.y.qq.com, reject
+host, tmeadcomm.y.qq.com, reject
+host, tpns.qq.com, reject
+host, v.gdt.qq.com, reject
+host, v2.gdt.qq.com, reject
+host, win.gdt.qq.com, reject
+host, wup.imtt.qq.com, reject
+host, tpstelemetry.tencent.com, reject
+host, ii.gdt.qq.com, reject
+host-keyword, trace.qq.com, reject
+host-keyword, trace.video.qq.com, reject
+host-suffix, gdt.qq.com, reject
+host-suffix, l.qq.com, reject
+host-suffix, ugdtimg.com, reject
+ip-cidr, 47.110.187.87/32, reject, no-resolve
+
+# baidu
+host, afd.baidu.com, reject
+host, als.baidu.com, reject
+host, bgg.baidu.com, reject
+host, cpro.baidustatic.com, reject
+host, feed-image.baidu.com, reject
+host, click-bes.baidu.com, reject
+host, eclick.baidu.com, reject
+host, mobads-logs.baidu.com, reject
+host, mobads-pre-config.cdn.bcebos.com, reject
+host, mobads.baidu.com, reject
+host, nadvideo2.baidu.com, reject
+host, wn.pos.baidu.com, reject
+host, miniapp-ad.cdn.bcebos.com, reject
+host-suffix, union.baidu.cn, reject
+host-suffix, union.baidu.com, reject
+
+# Beizi
+host, sdk.beizi.biz, reject
+host, api-htp.beizi.biz, reject
+
+# JD
+host, dsp-x.jd.com, reject
+host, im-x.jd.com, reject
+host, xlog.jd.com, reject
+host, janapi.jd.com, reject
+
+# 163
+host, nex.163.com, reject
+host, iad.g.163.com, reject
+host, adx-bj.anythinktech.com, reject
+host, api.anythinktech.com, reject
+host, tk.anythinktech.com, reject
+host, da.anythinktech.com, reject
+host, gorgon.youdao.com, reject
+
+# Volives
+host, mssdk.volces.com, reject
+
+# Bridgeoos
+host, tk.bridgeoos.com, reject
+host, da.bridgeoos.com, reject
+host, api.bridgeoos.com, reject
+host, adx-os.bridgeoos.com, reject
+host, adx-sg-req.bridgeoos.com, reject
+host-suffix, bridgeoos.com, reject
+
+# Umeng
+host, cnlogs.umeng.com, reject
+host, errlog.umeng.com, reject
+host, errnewlog.umeng.com, reject
+host, ucc.umeng.com, reject
+host, ulogs.umeng.com, reject
+host, utoken.umeng.com, reject
+host, deeplink.umeng.com, reject
+host, aspect-upush.umeng.com, reject
+host, plbslog.umeng.com, reject
+host, log.umtrack.com, reject
+host, aaid.umeng.com, reject
+host, log.umsns.com, reject
+host, ulogs.umengcloud.com, reject
+
+# ======= W ======= #
+# 微信公众号
+host-suffix, wxs.qq.com, reject
+
+# ======= X ======= #
+# 小红书
+host, fe-static.xhscdn.com, reject

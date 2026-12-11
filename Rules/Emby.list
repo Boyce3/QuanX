@@ -1,0 +1,46 @@
+# NAME: Emby
+# AUTHOR: Boyce3
+# UPDATED: 2026-11-19
+
+# 终点站
+host,c.emby.wtf,Emby
+# 守候公益
+host,dc.newsntp.com,Emby
+host,lite.cn2gias.uk,Emby
+# 卷毛鼠
+host,mini.cr18.eu.org,Emby
+host,nano.cr18.eu.org,Emby
+# 纸片人小站
+host-suffix,embyplus.org,Emby
+host,stream-v2.9521732.xyz,Emby
+# 二次元
+host,media.nijigem.by,Emby
+host-suffix,cdn.bgp.yt,Emby
+# Nyamedia
+host-suffix,bangumi.ca,Emby
+# Doubon
+host,onatoshi.114514.quest,Emby
+# 电报服
+host,cf.imetyou.top,Emby
+host,alisttest.imetyou.top,Emby
+# 大V影院
+host-suffix,viclub.top,Emby
+host,cf.306699.xyz,Emby
+# CC
+host,cc.coemn.com,Emby
+host,cc.embycc.link,Emby
+host,dl.carryz.net,Emby
+host,lt1.carryz.net,Emby
+# Saturday
+host,lite.saturdayent.top,Emby
+# 非越
+host-suffix,sfcj.org,Emby
+host,media.emby.pro,Emby
+# 莉莉服
+host-suffix,lilyemby.com,Emby
+host-keyword,lilyemby,Emby
+# 予初
+host,aaa.yusen6.ccwu.cc,Emby
+host,emby.yusen.us.ci,Emby
+host,embya.yusen.cyou,Emby
+host,emby.yusen.cc.cd,Emby
